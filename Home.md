@@ -15,4 +15,4 @@ Ponadto zająłem się poprawą wszystkich wycieków pamięci i nieodpowiedniego
 
 Był to pierwszy większy projekt z którym się spotkałem. Nauczył mnie przede wszystkim radzenia sobie 
 z większą ilością problemów w jednym projekcie. Pokazał potencjał obliczeniowy który kryje się w prostych 
-algorytmach rozwiązujących macierze (subiektywnie na początku dość trudnych ;p). Co więcej wyrobił we mnie intuicję w posługiwaniu się pamięcią, jej odpowiednią alokacją, realokacją oraz zwalnianie. Cały projekt pokazał również jak ważny jest clean-code oraz dzielenie kodu na moduły. 
+algorytmach rozwiązujących macierze (subiektywnie na początku dość trudnych ;p). Co więcej wyrobił we mnie intuicję w posługiwaniu się pamięcią, jej odpowiednią alokacją, realokacją oraz zwalnianie. Cały projekt pokazał również jak ważny jest clean-code oraz dzielenie kodu na moduły. Zetknąłem się również z większymi danymi i testowaniem i usprawnianiem złożoności obliczeniowej w praktyce oraz wykorzystywaniem pamięci.
